@@ -75,6 +75,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [1202-smallest-string-with-swaps](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1254-number-of-closed-islands/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -89,6 +90,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [1202-smallest-string-with-swaps](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1254-number-of-closed-islands/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Binary Tree
@@ -122,6 +124,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [0922-sort-array-by-parity-ii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1254-number-of-closed-islands/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -296,6 +299,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | ------- | ------- |
 | [0835-image-overlap](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0835-image-overlap/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1254-number-of-closed-islands/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -582,6 +586,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [1267-count-servers-that-communicate](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -642,6 +647,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1254-number-of-closed-islands/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
