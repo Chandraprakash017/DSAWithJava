@@ -169,6 +169,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [3665-twisted-mirror-path-count](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3875-construct-uniform-parity-array-i](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -200,6 +201,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -295,6 +297,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [3525-find-x-value-of-array-ii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3525-find-x-value-of-array-ii/) | Hard |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3783-mirror-distance-of-an-integer](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
@@ -568,6 +571,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## String Matching
