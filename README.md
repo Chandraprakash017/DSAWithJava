@@ -72,6 +72,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | ------- | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0563-binary-tree-tilt/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -88,6 +89,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [0111-minimum-depth-of-binary-tree](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0279-perfect-squares](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0279-perfect-squares/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0672-bulb-switcher-ii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -256,6 +258,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [0190-reverse-bits](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0190-reverse-bits/) | Easy |
 | [0389-find-the-difference](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0389-find-the-difference/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
@@ -292,6 +295,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [0523-continuous-subarray-sum](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0836-rectangle-overlap](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0836-rectangle-overlap/) | Easy |
 | [1201-ugly-number-iii](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1201-ugly-number-iii/) | Medium |
