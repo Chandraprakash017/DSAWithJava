@@ -381,6 +381,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -417,6 +418,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -429,6 +431,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [0412-fizz-buzz](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0415-add-strings/) | Easy |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2390-removing-stars-from-a-string/) | Medium |
