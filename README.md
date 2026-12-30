@@ -143,6 +143,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [1882-process-tasks-using-servers](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
@@ -242,6 +243,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -383,6 +385,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [1844-replace-all-digits-with-characters](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -658,6 +661,7 @@ If the file is in the root folder, compile and run it from the repository root i
 | [0347-top-k-frequent-elements](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/Chandraprakash017/DSAWithJava/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/Chandraprakash017/DSAWithJava/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Chandraprakash017/DSAWithJava/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Chandraprakash017/DSAWithJava/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
